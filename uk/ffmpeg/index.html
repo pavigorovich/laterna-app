@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laterna — Вихідний код FFmpeg</title>
+<meta name="description" content="Вихідний код FFmpeg, який використовує Laterna, і як зібрати його та поставити в застосунок свою версію.">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../icon.png">
+<link rel="alternate" hreflang="en" href="../../ffmpeg/">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../../uk/"><img src="../../icon.png" alt="" width="48" height="48"><span>Laterna</span></a>
+    <nav>
+      <a href="../../uk/">Підтримка</a>
+      <a href="../../uk/privacy/">Приватність</a>
+      <a href="../../uk/terms/">Умови</a>
+      <a href="../../ffmpeg/" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1>Вихідний код FFmpeg</h1>
+    <p class="lead">Laterna використовує бібліотеки проєкту <a href="https://ffmpeg.org">FFmpeg</a> за ліцензією <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">LGPLv2.1</a>. Тут саме той код, з якого їх зібрано.</p>
+
+    <section>
+      <h2>Завантажити</h2>
+      <ul>
+        <li><a href="../../ffmpeg/ffmpeg-9.1.tar.xz">ffmpeg-9.1.tar.xz</a> (12,6 МБ): FFmpeg 9.1, як його випустили автори, без змін;</li>
+        <li><a href="../../ffmpeg/build.sh">build.sh</a>: скрипт, який налаштовує та збирає його для Laterna;</li>
+        <li><a href="../../ffmpeg/exports.txt">exports.txt</a>: символи, які експортує фреймворк;</li>
+        <li><a href="../../ffmpeg/README.txt">README.txt</a> (англійською).</li>
+      </ul>
+      <p>SHA-256 архіву:<br><code>1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433</code></p>
+    </section>
+
+    <section>
+      <h2>Своя версія в Laterna</h2>
+      <p>Скрипт не вмикає нічого, що потребує GPL чи невільної ліцензії. Він збирає libavformat, libavcodec, libswresample і libavutil в один динамічний фреймворк, <code>FFmpeg.framework</code>. На Mac можна поставити власну збірку замість <code>Laterna.app/Contents/Frameworks/FFmpeg.framework</code> і підписати застосунок наново. <a href="../../uk/terms/">Умови користування</a> це дозволяють.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">© 2026 Pavlo Duda. Laterna — застосунок для iPhone, iPad, Mac і Apple TV.</div>
+</footer>
+</body>
+</html>

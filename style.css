@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f2f6f6; --card: #ffffff; --text: #10262b; --muted: #55696e;
+  --accent: #0d6170; --line: #dbe5e6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #03161b; --card: #0a2830; --text: #eef4f4; --muted: #95abaf; --accent: #ffb347; --line: #173e47; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+header { background: linear-gradient(#13505c, #062a32); color: #fff; overflow: hidden; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 20px; }
+/* The lantern's light around the coil. */
+.brand { position: relative; display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; font-size: 24px; font-weight: 700; }
+.brand::before { content: ""; position: absolute; left: -76px; top: -76px; width: 200px; height: 200px; background: radial-gradient(closest-side, rgb(255 179 71 / 45%), transparent); }
+.brand img { position: relative; width: 48px; height: 48px; border-radius: 22.5%; }
+.brand span { position: relative; }
+nav { display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 15px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header a:focus-visible { outline: 2px solid #ffb347; outline-offset: 4px; border-radius: 4px; }
+nav a { color: #ffc97f; }
+nav a[aria-current="page"] { color: #fff; font-weight: 600; }
+main { padding: 12px 0 8px; }
+main p a, main li a { text-decoration: underline; text-underline-offset: 2px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 24px 0 6px; letter-spacing: -0.01em; }
+.lead { color: var(--muted); margin: 0 0 20px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 4px 22px 10px; margin: 16px 0; }
+h2 { font-size: 20px; margin: 18px 0 6px; }
+h3 { font-size: 17px; margin: 18px 0 2px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 22px; }
+li { margin: 5px 0; }
+code { font: 15px ui-monospace, "SF Mono", Menlo, monospace; background: var(--line); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
+.mail { font-size: 19px; font-weight: 600; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: 14px; padding: 16px 0 40px; }

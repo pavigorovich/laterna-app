@@ -1,0 +1,4 @@
+# FFmpeg's public API, what its own shared builds export; internals stay hidden.
+_av*
+_swr*
+_swresample*
